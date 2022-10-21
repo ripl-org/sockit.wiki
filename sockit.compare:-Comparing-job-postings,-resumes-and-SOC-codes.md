@@ -1,7 +1,9 @@
 The `sockit compare` command performs pairwise distance comparisons in skill
-topic space between any combination of job postings, resumes, and SOC codes.
-Manhattan distance is calculated by default, but Euclidean and cosine distance
-are also supported.
+space between any combination of job postings, resumes, and SOC codes.
+Similarity is defined as the inverse of distance, and can be calculated
+using cosine distance (default), Euclidean distance, Manhattan distance,
+or [Kullback–Leibler](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence)
+divergence.
 
 As an example, consider the comparison of the teacher job posting to both the
 teacher resume and paralegal resume from above. The teacher job and teacher
