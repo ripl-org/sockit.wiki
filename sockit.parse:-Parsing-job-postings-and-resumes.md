@@ -299,7 +299,7 @@ correspond to the job posting examples from above.
 ## Resume example #1: teacher
 
     $ sockit parse --type resume --input test/resume/teacher.txt
-{
+    {
       "Zipcode": [],
       "Education": [
         {
@@ -440,7 +440,7 @@ correspond to the job posting examples from above.
 ## Resume example #2: production supervisor
 
     $ sockit parse --type resume --input test/resume/supervisor.pdf
-{
+    {
       "Zipcode": [],
       "Education": [],
       "Experience": [
@@ -574,7 +574,7 @@ correspond to the job posting examples from above.
 ## Resume example #3: paralegal
 
     $ sockit parse --type resume --input test/resume/paralegal.docx
-{
+    {
       "Zipcode": [
         "07928"
       ],
