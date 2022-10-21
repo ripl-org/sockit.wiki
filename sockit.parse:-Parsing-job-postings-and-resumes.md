@@ -4,7 +4,7 @@ Job postings are parsed by line and lines that contain non-skill information
 such as benefits or EEO language are suppressed, while all remaining lines
 are scanned with a prefix tree for skill keywords. The resulting skills
 vector is used to determine the SOC codes of the closest 10 occupations
-in skill topic space.
+in the SOC-skill matrix.
 
 The `test` directory contains three sample job postings (in a variety of
 input formats) that illustrate this, shown below.
